@@ -21,3 +21,9 @@
 * Upload a profile photo
 * Add a bio
 * Show list of stickers
+
+## Nice to have
+
+## 1. Comments
+* View comments on a post 
+* CRUD operations on a post 
