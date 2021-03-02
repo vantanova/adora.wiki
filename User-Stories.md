@@ -99,3 +99,12 @@ As an authorized user I want to be able to create a post that will have a photo,
 4. Can I delete my profile page?
 * No user's can only edit their profile page.
 
+### User Story 5: Dashboard
+1. What is on the dashboard?
+* The dashboard will comprise of all the fetched posts in the database. 
+
+2. How can the user interact with the feed on their dashboard? 
+* The user can scroll through all posts.
+
+3. Can posts be hidden from the dashboard? 
+* Posts can not be hidden for a user. 
