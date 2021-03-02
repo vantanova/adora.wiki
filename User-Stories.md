@@ -64,7 +64,7 @@ As an authorized user I want to be able to create a post that will have a photo,
 3. Can posts be deleted?
 * They can be deleted.
 
-4. What features can none owners of the post access?
+4. What features can non owners of the post access?
 * They can like posts. 
 
 6. What features can the owner access?
@@ -72,26 +72,26 @@ As an authorized user I want to be able to create a post that will have a photo,
 
 ### User Story 4: Stickers
 1. What are the features of a sticker? 
-* Tasks have a title, rarity, and a description. 
+* Stickers have a photo, title, rarity, and a description. 
 
 2. Can stickers be deleted?
-* Tasks can only be viewed in a users profile. 
+* Stickers can only be viewed in a users profile, can't be deleted. 
 
 3. How will the user receive stickers? 
-* 3 will be granted to a user upon account creation, the rest will earned.
+* Three will be granted to a user upon account creation, the rest will earned through posts.
 
 4. How will a user earn stickers?
-* Posts can be given a sticker and it will be removed from the granter.
+* Posts can be given a sticker and it will be removed from the granter's profile.
 
 5. Will stickers always show on a post?
-* Given stickers on a post will always appear.
+* Given stickers on a post will always appear, even after it has been given away.
 
 ### User Story 5: Profile Page
 1. What is on a profile page?
 * The profile page will have the user's book of owned sticker, their posts, username, biography section and profile picture.
 
 2. Can a user edit information on their profile page?
-* Yes the user information is completely customizable.
+* Yes the user's photo and biography is customizable.
 
 3. Can a user view another user's profile page?
 * Yes user's can view profile pages that are not their own.
