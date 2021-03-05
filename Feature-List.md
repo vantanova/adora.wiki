@@ -7,10 +7,8 @@
 * Logout
 * Can't access certain features unless logged in
 
-### 3. Projects
-* Create Projects, Delete Projects
-* View projects from profile 
-* Assign team members
+### 3. Posts
+* Create Posts, Delete Posts
 
 ### 4. Stickers
 * Assign stickers to posts 
